@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0878c9">
+  <title>Aquashield | Water Safety</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+
+<header class="navbar">
+  <h2>💧 Aquashield</h2>
+  <span>Community Water Watch</span>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <p>COMMUNITY WATER WATCH</p>
+    <h1>Know Your Water.<br>
+      <span>Protect Your Community.</span>
+    </h1>
+    <p>Report water concerns and share information with your community.</p>
+    <small>Community observations do not confirm drinking-water safety.</small>
+  </section>
+
+  <section id="auth-panel" class="card">
+    <h2>Welcome to Aquashield</h2>
+    <form id="auth-form">
+      <input id="email" type="email"
+        placeholder="Email address" required>
+      <input id="password" type="password"
+        placeholder="Password (minimum 6 characters)"
+        minlength="6" required>
+      <button type="submit" id="signin-btn">Sign In</button>
+      <button type="button" id="signup-btn">Create Account</button>
+      <p id="auth-message"></p>
+    </form>
+  </section>
+
+  <section id="app-panel" class="dashboard hidden">
+
+    <div class="card">
+      <h2>Report Water Issues</h2>
+
+      <form id="report-form">
+        <input id="source-name"
+          placeholder="Water source name" required>
+
+        <input id="source-location"
+          placeholder="Location / Area" required>
+// To make observations where water can have same characteristics or not in the way.
+        <select id="observation" required>
+          <option value="">Select observation</option>
+          <option>Unusual colour</option>
+          <option>Unusual smell</option>
+          <option>Visible particles</option>
+          <option>Low or no water flow</option>
+          <option>Possible nearby contamination</option>
+          <option>No visible issue noticed</option>
+          <option>Other concern</option>
+        </select>
+
+        <textarea id="details"
+          placeholder="Additional details (optional)"></textarea>
+
+        <button type="submit" id="submit-report">
+          Submit Report
+        </button>
+        <p id="report-message"></p>
+      </form>
+    </div>
+// To check the recends reports according to the user to change its.
+    <div class="card">
+      <h2>Recent Community Reports</h2>
+      <p class="notice">
+        Reports are unverified until reviewed so we should make .
+        sure do  not  to use these reports alone to determine
+        whether water is safe to drink.
+      </p>
+      <p id="report-count">0 reports</p>
+      <div id="reports-list"></div>
+    </div>
+
+  </section>
+
+</main>
+//To make footer we used this code
+<footer>
+  <p>© 2026 Aquashield | Built for community awareness.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
