@@ -1,2 +1,25 @@
-# aquashield
-AquaShield : A simple platform to monitor water quality and promote safe drinking water for everyone who lives in the city or village area. 💧
+# AquaGuard 💧
+
+A community water-safety awareness platform.
+
+## Technologies
+- HTML
+- CSS
+- JavaScript
+- Firebase Authentication
+- Cloud Firestore
+
+## Features
+- User registration
+- User login
+- Water source reporting
+- Community reports
+- Responsive mobile design
+- Installable web app
+
+## Important
+Community observations are not laboratory
+test results or drinking-water certification.
+
+## Deployment
+Deploy using Firebase Hosting.
